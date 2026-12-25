@@ -1,4 +1,4 @@
-name = "cloud-mail"
+name = "cloud-mail-eu"
 main = "src/index.js"
 compatibility_date = "2025-06-04"
 keep_vars = true
@@ -8,12 +8,12 @@ enabled = true
 
 [[d1_databases]]
 binding = "db"
-database_name = "cloud-mail-db"
-database_id = "b1e0a097-f8b4-4057-8fa4-a90ca61eb480"
+database_name = "cloud-mail-eu-db"
+database_id = "a3e9feea-ff87-4da2-bd3d-7156dec30e3f"
 
 [[kv_namespaces]]
 binding = "kv"
-id = "dbb926e127794a9bb618a824e707ee81"
+id = "e34f2475ef9c4fdbbde1b6f729c10b29"
 
 [[send_email]]
 name = "forward"
@@ -39,8 +39,8 @@ tag = "v1"
 new_sqlite_classes = ["MailHub"]
 
 [vars]
-domain = ["diluk.loc.cc"]
-admin = "admin@diluk.loc.cc"
+domain = ["tbox.eu.cc", "diluk.eu.cc", "diluxlabs.eu.cc"]
+admin = "admin@tbox.eu.cc"
 
 [build]
 command = "pnpm --prefix ../mail-vue install && pnpm --prefix ../mail-vue run build"
